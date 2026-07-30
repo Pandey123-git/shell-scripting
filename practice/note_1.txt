@@ -1,0 +1,7 @@
+SHELL SCRIPTING
+* Shell scripting is an important skill to have for anyone working on POSIX-based systems.
+* Shell scripting developed in the context of the UNIX operating system from Bell Labs.
+* The Bourne shell was a real programming language.
+* First shell was written by Thompson shell around 1970-1976.
+* 
+

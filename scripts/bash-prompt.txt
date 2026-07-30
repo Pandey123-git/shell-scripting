@@ -1,0 +1,4 @@
+BASH PROMPT:
+* we can change the bash prompt by overriding the PS1 variable which holds the configuration.
+* and to make the custom configuration persist we need to change the .bashrc file present inside the home directory.
+* but to make custom bash prompt we can use tool called 'Bash Prompt Generator'

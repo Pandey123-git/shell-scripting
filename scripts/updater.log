@@ -1,0 +1,65 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Calculating upgrade...
+The following security updates require Ubuntu Pro with 'esm-infra' enabled:
+  fdisk libcairo-script-interpreter2 perl-base libsoup-gnome2.4-1
+  libdjvulibre-text libhttp-daemon-perl evolution-data-server-common
+  php7.4-cli linux-headers-generic-hwe-20.04 libopenjp2-7 git-gui
+  bind9-dnsutils poppler-utils libnghttp2-14 gstreamer1.0-alsa
+  libpackagekit-glib2-18 libedataserverui-1.2-2 libcups2 intel-microcode
+  uuid-runtime libfdisk1 gnupg-utils linux-libc-dev xserver-common
+  python3-mako vim-common libcurl4 gir1.2-soup-2.4 gpg-wks-client
+  gstreamer1.0-plugins-base-apps gcc-9-base openssl libblockdev-swap2 ruby2.7
+  xserver-xorg-core gir1.2-gdkpixbuf-2.0 gnupg-l10n libgdk-pixbuf2.0-0
+  libc6-dbg libssh-4 libc6-dev liblcms2-2 libcairo-gobject2
+  libpython3.8-minimal libctf-nobfd0 libwbclient0 git-man python3-jwt
+  libcairo2-dev libsystemd0 php7.4-json mysql-client-8.0 gcc-10-base
+  libexpat1-dev libavahi-glib1 gstreamer1.0-plugins-good libgs9 cpp-9
+  libedata-cal-2.0-1 libpng-dev libkmod2 libasound2-data libmount1 snapd
+  libpam-cap mysql-server libsqlite3-0 mysql-server-8.0 python3-urllib3
+  binutils bind9-host libarchive13 php7.4 libitm1 libavahi-common-data
+  xdg-dbus-proxy perl-modules-5.30 libavahi-common3 sudo libncurses6
+  dnsmasq-base gir1.2-accountsservice-1.0 libc6 nano gpg-wks-server util-linux
+  libpython3.8 python3.8 python-apt-common xserver-xorg-legacy git libwinpr2-2
+  gpg libblockdev-crypto2 udev locales gstreamer1.0-plugins-base
+  cups-server-common evolution-data-server vim-nox libasan5 libblockdev-loop2
+  libquadmath0 libklibc libblockdev-fs2 cups-common packagekit-tools
+  linux-image-generic-hwe-20.04 libblockdev-part2 libncursesw6
+  openjdk-11-jre-headless python3-requests libexpat1
+  libgstreamer-plugins-good1.0-0 kmod libudev1 libapparmor1 libsoup2.4-1
+  gstreamer1.0-pulseaudio libstdc++-9-dev systemd-timesyncd dirmngr
+  libmount-dev php7.4-opcache mount libavahi-ui-gtk3-0 linux-generic-hwe-20.04
+  libperl5.30 samba-libs binutils-x86-64-linux-gnu xserver-xephyr libinput-bin
+  gitk gstreamer1.0-gtk3 libblkid1 libebackend-1.2-10 cups-filters
+  libglib2.0-dev-bin libtiff5 udisks2 libtsan0 libfreerdp2-2
+  python3-cryptography libc-bin libubsan1 libebook-1.2-20 cups-ppdc g++-9
+  libtinfo6 libruby2.7 libcaca0 mysql-client-core-8.0 sed avahi-daemon libcap2
+  libcupsfilters1 python3.8-minimal libgstreamer-gl1.0-0 openjdk-11-jdk tar
+  systemd-sysv libcap2-bin libblockdev2 libuuid1 php7.4-mysql openjdk-11-jre
+  libavahi-core7 gcc-9 gir1.2-udisks-2.0 libglib2.0-bin vim-runtime gpgv vim
+  libpam-systemd libxfont2 libgstreamer-plugins-base1.0-0 xwayland
+  php7.4-readline xz-utils libglib2.0-dev gstreamer1.0-x ghostscript
+  packagekit liblsan0 systemd libgomp1 libsmartcols1 rfkill
+  libgdk-pixbuf2.0-bin libfontembed1 libssh-gcrypt-4
+  gir1.2-gst-plugins-base-1.0 xxd uuid-dev ncurses-bin libblockdev-utils2
+  ghostscript-x libgdk-pixbuf2.0-common libsmbclient libgdk-pixbuf2.0-dev
+  openssh-client libnss-systemd libgs9-common avahi-autoipd bsdutils
+  binutils-common libasound2 libsynctex2 libblockdev-part-err2 libgcc-s1
+  libglib2.0-data ncurses-base cups-filters-core-drivers libdjvulibre21
+  libc-dev-bin libxml2 gir1.2-packagekitglib-1.0 libbinutils
+  libebook-contacts-1.2-3 libpython3.8-stdlib libgnutls30 libnss3
+  libedata-book-1.2-26 apache2-bin libudisks2-0 perl rsync vim-tiny apparmor
+  libecal-2.0-1 libpng-tools wget php7.4-common cups-bsd avahi-utils
+  cups-core-drivers libatomic1 libpoppler-cpp0v5 cups-daemon libssl1.1
+  accountsservice libtasn1-6 gnupg libcc1-0 libprotobuf17 libcamel-1.2-62
+  libcairo2 libcupsimage2 libexiv2-27 libpoppler-glib8 liblzma5 libstdc++6
+  libpoppler97 libavahi-client3 cups curl gstreamer1.0-packagekit libblkid-dev
+  cups-client cups-ipp-utils klibc-utils liblcms2-utils
+  openjdk-11-jdk-headless gpg-agent libapache2-mod-php7.4
+  libedataserver-1.2-24 libfreerdp-client2-2 libglib2.0-0 bind9-libs
+  libcurl3-gnutls gpgconf gstreamer1.0-gl libatopology2 python3-apt
+  libaccountsservice0 libinput10 libctf0 cups-browsed libgcc-9-dev libxslt1.1
+  gpgsm tzdata mysql-server-core-8.0 libkpathsea6 libpng16-16
+Learn more about Ubuntu Pro at https://ubuntu.com/pro
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
